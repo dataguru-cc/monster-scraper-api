@@ -70,38 +70,84 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "location": "string",
-  "search_url": "https://example.com/...",
-  "total_results": 0,
-  "returned_results": 0,
+  "query": "product manager",
+  "location": "United States",
+  "search_url": "https://www.monster.com/jobs/search?q=product+manager&page=1",
+  "total_results": 187597,
+  "returned_results": 20,
   "results": [
     {
-      "job_id": "1234567890",
-      "title": "string",
-      "url": "https://example.com/...",
-      "company": "string",
-      "location": "string",
+      "job_id": "ec2283ab-ae09-4b1b-ae5b-47e1f8757442",
+      "title": "Product Manager - Category Merchandise (Truck-Jeep/Hot Rod Accessories/ Oil-Chemicals)",
+      "url": "https://www.monster.com/job-openings/product-manager-category-merchandise-truck-jeep-hot-rod-accessories-oil-chemicals-watervliet-mi--ec2283ab-ae09-4b1b-ae5b-47e1f8757442",
+      "company": "Lane Automotive",
+      "location": "Watervliet, MI",
       "locations": [
         {
-          "city": "string",
-          "region": "string",
-          "country": "string",
-          "display": "string"
+          "city": "Watervliet",
+          "region": "MI",
+          "country": "US",
+          "display": "Watervliet, MI"
         }
       ],
-      "workplace_type": "string",
-      "remote": "string",
       "employment_types": [
-        "string"
+        "other"
       ],
-      "date_posted": "string",
-      "date_recency": "string",
-      "short_description": "string",
-      "apply_url": "https://example.com/..."
+      "date_posted": "2026-12-08T05:48:18.988Z",
+      "date_recency": "7 days ago",
+      "short_description": "Determine stocking levels for new and current SKUs and brands, using trend analysis, vendor input, and category insights to ensure the right products are available for customers. Lane Automotive Values: Integrity : Be g",
+      "apply_url": "https://www.monster.com/job-openings/product-manager-category-merchandise-truck-jeep-hot-rod-accessories-oil-chemicals-watervliet-mi--ec2283ab-ae09-4b1b-ae5b-47e1f8757442"
+    },
+    {
+      "job_id": "e7259868-d5c6-49f2-87fb-7231f45f6ee8",
+      "title": "Technical Product Manager",
+      "url": "https://www.monster.com/job-openings/technical-product-manager-weymouth-ma--e7259868-d5c6-49f2-87fb-7231f45f6ee8",
+      "company": "Electroswitch Switches & Relays",
+      "location": "Weymouth, MA",
+      "locations": [
+        {
+          "city": "Weymouth",
+          "region": "MA",
+          "country": "US",
+          "display": "Weymouth, MA"
+        }
+      ],
+      "workplace_type": "ONSITE",
+      "remote": "onsite",
+      "employment_types": [
+        "full time",
+        "other"
+      ],
+      "date_posted": "2026-07-20T15:50:06.352Z",
+      "date_recency": "4 months ago",
+      "short_description": "Electroswitch is a leading provider of switching, monitoring, and control solutions for the power industry, serving the utility, industrial power, and defense markets worldwide. This role provides technical and commerci",
+      "apply_url": "https://www.monster.com/job-openings/technical-product-manager-weymouth-ma--e7259868-d5c6-49f2-87fb-7231f45f6ee8"
+    },
+    {
+      "job_id": "d764d9cb-bbcd-4a4b-80eb-86b2b5bf427e",
+      "title": "Sr Manager Digital Product Management",
+      "url": "https://www.monster.com/job-openings/sr-manager-digital-product-management-austin-tx--d764d9cb-bbcd-4a4b-80eb-86b2b5bf427e",
+      "company": "Confidential",
+      "location": "Austin, TX",
+      "locations": [
+        {
+          "city": "Austin",
+          "region": "TX",
+          "country": "US",
+          "display": "Austin, TX"
+        }
+      ],
+      "workplace_type": "REMOTE",
+      "remote": "remote",
+      "employment_types": [
+        "contract"
+      ],
+      "date_posted": "2026-12-02T21:45:58.108Z",
+      "date_recency": "12 days ago",
+      "short_description": "This is a hands-on delivery role: turning an approved offer and roadmap into coordinated, on-time delivery across the account open, money movement, trading, data delivery, statements, and service and operations workstre",
+      "apply_url": "https://www.monster.com/job-openings/sr-manager-digital-product-management-austin-tx--d764d9cb-bbcd-4a4b-80eb-86b2b5bf427e"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -146,31 +192,28 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "job_id": "1234567890",
-  "title": "string",
-  "url": "https://example.com/...",
-  "company": "string",
-  "location": "string",
+  "job_id": "ec2283ab-ae09-4b1b-ae5b-47e1f8757442",
+  "title": "Product Manager - Category Merchandise (Truck-Jeep/Hot Rod Accessories/ Oil-Chemicals)",
+  "url": "https://www.monster.com/job-openings/product-manager-category-merchandise-truck-jeep-hot-rod-accessories-oil-chemicals-watervliet-mi--ec2283ab-ae09-4b1b-ae5b-47e1f8757442",
+  "company": "Lane Automotive",
+  "location": "Watervliet, MI",
   "locations": [
     {
-      "city": "string",
-      "region": "string",
-      "country": "string",
-      "display": "string"
+      "city": "Watervliet",
+      "region": "MI",
+      "country": "US",
+      "display": "Watervliet, MI"
     }
   ],
-  "workplace_type": "string",
-  "remote": "string",
   "employment_types": [
-    "string"
+    "other"
   ],
-  "date_posted": "string",
-  "date_recency": "string",
-  "short_description": "string",
-  "description": "string",
-  "apply_url": "https://example.com/...",
-  "status": "string",
-  "error": "string",
+  "date_posted": "2026-12-08T05:48:18.988Z",
+  "date_recency": "7 days ago",
+  "short_description": "Determine stocking levels for new and current SKUs and brands, using trend analysis, vendor input, and category insights to ensure the right products are available for customers. Lane Automotive Values: Integrity : Be g",
+  "apply_url": "https://www.monster.com/job-openings/product-manager-category-merchandise-truck-jeep-hot-rod-accessories-oil-chemicals-watervliet-mi--ec2283ab-ae09-4b1b-ae5b-47e1f8757442",
+  "description": "Determine stocking levels for new and current SKUs and brands, using trend analysis, vendor input, and category insights to ensure the right products are available for customers. Lane Automotive Values: Integrity : Be g",
+  "status": "active",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
