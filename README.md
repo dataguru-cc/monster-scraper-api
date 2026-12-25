@@ -2,14 +2,14 @@
 
 Scrape Monster with a JSON API. This repo has working Python examples for DataGuru's Monster scraper APIs: Monster Job Search and Monster Job Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0018 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Monster APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Monster Job Search](#monster-job-search) | Search Monster.com job listings by keyword and location and get matching jobs with titles, companies, locations, salaries, employment types, posting dates, summaries and apply links. | $0.02 | [https://dataguru.cc/apis/monster-job-search/](https://dataguru.cc/apis/monster-job-search/) |
-| [Monster Job Details](#monster-job-details) | Get the full details of a Monster.com job posting from its URL, including the job description, company, locations, salary, employment type, posting and expiry dates, and apply link. | $0.0022 | [https://dataguru.cc/apis/monster-job-details/](https://dataguru.cc/apis/monster-job-details/) |
+| [Monster Job Search](#monster-job-search) | Search Monster.com job listings by keyword and location and get matching jobs with titles, companies, locations, salaries, employment types, posting dates, summaries and apply links. | $0.0018 | [https://dataguru.cc/apis/monster-job-search/](https://dataguru.cc/apis/monster-job-search/) |
+| [Monster Job Details](#monster-job-details) | Get the full details of a Monster.com job posting from its URL, including the job description, company, locations, salary, employment type, posting and expiry dates, and apply link. | $0.0018 | [https://dataguru.cc/apis/monster-job-details/](https://dataguru.cc/apis/monster-job-details/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search Monster.com job listings by keyword and location and get matching jobs with titles, companies, locations, salaries, employment types, posting dates, summaries and apply links.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/monster/jobs/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/monster-job-search/
 - Documentation: https://dataguru.cc/documentation/monster-job-search/
@@ -166,7 +166,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get the full details of a Monster.com job posting from its URL, including the job description, company, locations, salary, employment type, posting and expiry dates, and apply link.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/monster/jobs/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/monster-job-details/
 - Documentation: https://dataguru.cc/documentation/monster-job-details/

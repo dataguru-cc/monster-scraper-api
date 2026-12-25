@@ -1,8 +1,8 @@
 """Monster scraper API: asyncio + httpx example.
 
 Runs DataGuru's Monster APIs and prints the JSON they return:
-  - Monster Job Search: $0.02 per successful request ($20.00 per 1,000)
-  - Monster Job Details: $0.0022 per successful request ($2.20 per 1,000)
+  - Monster Job Search: $0.0018 per successful request ($1.80 per 1,000)
+  - Monster Job Details: $0.0018 per successful request ($1.80 per 1,000)
 
 Setup:
     pip install -r requirements.txt
