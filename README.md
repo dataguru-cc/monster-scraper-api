@@ -45,7 +45,7 @@ Search Monster.com job listings by keyword and location and get matching jobs wi
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/monster/jobs/search`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/monster-job-search/
 - Documentation: https://dataguru.cc/documentation/monster-job-search/
 
@@ -167,7 +167,7 @@ Get the full details of a Monster.com job posting from its URL, including the jo
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/monster/jobs/details`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/monster-job-details/
 - Documentation: https://dataguru.cc/documentation/monster-job-details/
 
